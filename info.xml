@@ -8,8 +8,8 @@
     <author>Andie Hunt</author>
     <email>info@aghstrategies.com</email>
   </maintainer>
-  <releaseDate>2022-08-11</releaseDate>
-  <version>2.1</version>
+  <releaseDate>2026-12-12</releaseDate>
+  <version>2.2</version>
   <develStage>stable</develStage>
   <urls>
     <url desc="documentation">http://aghstrategies.com/counties</url>
@@ -17,6 +17,7 @@
   </urls>
   <compatibility>
     <ver>5.51</ver>
+    <ver>6.18</ver>
   </compatibility>
   <comments>Use this extension to load counties for the United States.  After installation, this extension does nothing (and can even be disabled).</comments>
   <civix>
